@@ -1,0 +1,46 @@
+:root {
+  --page: #f4f1ea;
+  --surface: #fffdf8;
+  --input: #f7f7f2;
+  --ink: #1e2722;
+  --muted: #69746e;
+  --line: #dcd6ca;
+  --accent: #2f7d6f;
+  --danger: #c2503e;
+  --danger-soft: #fff3ef;
+  --ok: #5b8e45;
+  --shadow: 0 18px 50px rgba(54, 48, 38, 0.12);
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: var(--ink);
+  background: var(--page);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  letter-spacing: 0;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(47, 125, 111, 0.28);
+  outline-offset: 2px;
+}
